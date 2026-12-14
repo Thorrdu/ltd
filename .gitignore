@@ -17,6 +17,9 @@
 /public/hot
 /public/storage
 /public/img/demandes
+/public/photo
+/public/videos
+/public/stock.zip
 /public/_backup
 /storage/*.key
 /storage/pail
